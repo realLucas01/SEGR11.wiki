@@ -1,13 +1,28 @@
-Datum: ##.##.####
+Datum: ?
 
-Kategorie nach Kalkulation: #
-Gebrauchte Zeit: #
+Kategorie nach Kalkulation: Angebotstext/Pflichtenheft/Lastenheft
+Gebrauchte Zeit: 5h
 Was gemacht:
+- Erstellung Kategorien für Angebot
+- Strukturierung und Abschätzung
+- Absprache für Rollenverteilung
+- Umsetzung von Rückmeldungen
+- Reviews schreiben
 
-Datum: ##.##.####
 
-Kategorie nach Kalkulation: #
-Gebrauchte Zeit: #
+
+----------------------
+
+
+Datum: 19.03.2026, 26.03.2026
+
+Kategorie nach Kalkulation: Entwicklungsumgebung
+Gebrauchte Zeit: 4h
 Was gemacht:
+- Recherche
+- Dokumentationstools bewertet
+- Kollaborationstools bewertet
+- Umsetzung Feedback
+- Feedback verfassen, Kontrolle Lesen
 
 
