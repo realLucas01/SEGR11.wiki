@@ -1,7 +1,7 @@
 Datum: ?
 
-Kategorie nach Kalkulation: Angebotstext/Pflichtenheft/Lastenheft
-Gebrauchte Zeit: 5h
+Kategorie nach Kalkulation: Angebotstext/Pflichtenheft/Lastenheft     
+Gebrauchte Zeit: 5h    
 Was gemacht:
 - Erstellung Kategorien für Angebot
 - Strukturierung und Abschätzung
@@ -16,8 +16,8 @@ Was gemacht:
 
 Datum: 19.03.2026, 26.03.2026
 
-Kategorie nach Kalkulation: Entwicklungsumgebung
-Gebrauchte Zeit: 4h
+Kategorie nach Kalkulation: Entwicklungsumgebung     
+Gebrauchte Zeit: 4h    
 Was gemacht:
 - Recherche
 - Dokumentationstools bewertet
