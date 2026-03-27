@@ -1,6 +1,34 @@
-Datum: 26.03.2026
+#### Datum: ???
 
-Kategorie nach Kalkulation: Dokumentation    
-Gebrauchte Zeit: 1.5 Stunden     
-Was gemacht: Vergleichsarbeit Tools 
-    
+Kategorie nach Kalkulation: Dokumentation, Pflichtenheft, Angebotstext    \
+Gebrauchte Zeit: ??? \
+Was gemacht:
+- Erstellung des hauseigenes Firmenportraits
+- Erstellung des Klassendiagramms für das Pflichtenheft
+- Definierung des Projektumfanges durch Muss- und Kannkriterien 
+
+
+
+
+---
+
+#### Datum: 20.03.2026
+
+Kategorie nach Kalkulation: Dokumentation    \
+Gebrauchte Zeit: 2 Stunden \
+Was gemacht:
+- Erste Informationssammlung und Vergleichstabellen Erstellung für die Tools der Entwicklungsumgebung.
+- Spezialisiert in den Bereichen IDE und Build-Tools
+
+---
+
+#### Datum: 26.03.2026
+
+Kategorie nach Kalkulation: Dokumentation    \
+Gebrauchte Zeit:  1.5 Stunden \
+Was gemacht:
+- Formatierung und Feinschliff an dem Vergleich der Entwicklungsumgebung an den Tools: IDE und Build
+
+
+---
+
