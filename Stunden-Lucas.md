@@ -1,0 +1,37 @@
+---
+
+Datum: ?
+
+Kategorie nach Kalkulation: **Konzeption**          
+Gebrauchte Zeit: **12h**          
+Was gemacht:            
+- Erstellung Pflichtenheft Sektionen 1,2,4 und 5.
+- Zusammenführen der einzelnen Pflichtenheft-Teile.
+- Einführen/Fixen einer einheitlichen Formatierung.
+- Erstellen des Inhaltsverzeichnis
+- Korrekturlesen und letzte Schliffe so wie Header Daten von AG, AN usw.
+- Bearbeitung von Reviews
+
+---
+
+Datum: 19.03.2026
+
+Kategorie nach Kalkulation: **Dokumentation**    
+Gebrauchte Zeit: **45min**    
+Was gemacht: 
+- Überblick über das die nächste Phase des Projektes verschafft, um besser planen zu können
+- Neue Issues und Milestones erstellt 
+
+---
+
+Datum: 25.03.2026
+
+Kategorie nach Kalkulation: **Dokumentation**       
+Gebrauchte Zeit: **3h**       
+Was gemacht: 
+- Versions und Code Convention Sektionen für die Entwicklungsumgebung überarbeitet/hinzugefügt
+- Reviews bearbeitet
+
+---
+
+
