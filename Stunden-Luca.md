@@ -1,7 +1,7 @@
-#### Datum: 14
+#### Datum: ???
 
 Kategorie nach Kalkulation: Dokumentation, Pflichtenheft, Angebotstext    \
-Gebrauchte Zeit: ??? \
+Gebrauchte Zeit: 14 \
 Was gemacht:
 - Erstellung des hauseigenes Firmenportraits
 - Erstellung des Klassendiagramms für das Pflichtenheft
