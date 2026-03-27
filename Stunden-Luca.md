@@ -1,4 +1,4 @@
-#### Datum: ???
+#### Datum: 14
 
 Kategorie nach Kalkulation: Dokumentation, Pflichtenheft, Angebotstext    \
 Gebrauchte Zeit: ??? \
