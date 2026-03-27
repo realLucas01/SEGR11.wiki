@@ -1,6 +1,6 @@
 #### Datum: ???
 
-Kategorie nach Kalkulation: Dokumentation, Pflichtenheft, Angebotstext    \
+Kategorie nach Kalkulation: Konzeption    \
 Gebrauchte Zeit: 14 Stunden \
 Was gemacht:
 - Erstellung des hauseigenes Firmenportraits
