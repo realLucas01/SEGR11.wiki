@@ -1,6 +1,6 @@
 ---
 
-Datum: ?
+#### Datum: ?
 
 Kategorie nach Kalkulation: **Konzeption**          
 Gebrauchte Zeit: **12h**          
@@ -14,7 +14,7 @@ Was gemacht:
 
 ---
 
-Datum: 19.03.2026
+#### Datum: 19.03.2026
 
 Kategorie nach Kalkulation: **Dokumentation**    
 Gebrauchte Zeit: **45min**    
@@ -24,7 +24,7 @@ Was gemacht:
 
 ---
 
-Datum: 25.03.2026
+#### Datum: 25.03.2026
 
 Kategorie nach Kalkulation: **Dokumentation**       
 Gebrauchte Zeit: **3h**       
@@ -33,5 +33,3 @@ Was gemacht:
 - Reviews bearbeitet
 
 ---
-
-
