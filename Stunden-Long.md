@@ -1,0 +1,28 @@
+#### Datum: ?
+
+Kategorie nach Kalkulation: **Dokumentation*\
+Gebrauchte Zeit: **10h**\
+Was gemacht:
+- Ausarbeitung des vollumfänglichen Dokumentationskonzepts, der Zielgruppen und Inhaltsformate für das Pflichtenheft
+- Definition des iterativen Vorgehensmodells, der Arbeitspakete sowie des Meilenstein- und Zeitplans
+- Spezifikation der Entwicklungsumgebung, der Build-Tools und der einzuhaltenden Code-Konventionen
+- Erstellung des zentralen Projektglossars zur Sicherstellung einer einheitlichen Terminologie
+- Rückmeldungen schreiben
+
+---
+#### Datum: 25.03.2026
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **2.5h**\
+Was gemacht:
+- Recherche und Auswertung verschiedener Frameworks zur Test-Automatisierung JUnit 5, TestNG und Mockito für die Projektarchitektur
+- Gegenüberstellung und systematische Bewertung von KI-Tools ChatGPT, GitHub Copilot und Tabnine hinsichtlich ihres architektonischen Nutzens
+
+---
+#### Datum: 26.03.2026
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- Analyse und detaillierte Bewertung von Obfuscator-Tools ProGuard, yGuard und DashO
+- Formatierung der Vergleichstabellen und Formulierung der professionellen Fazits zur Tool-Auswahl für die Projektdokumentation
