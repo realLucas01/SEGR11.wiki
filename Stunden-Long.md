@@ -1,6 +1,6 @@
 #### Datum: ?
 
-Kategorie nach Kalkulation: **Dokumentation*\
+Kategorie nach Kalkulation: **Dokumentation**\
 Gebrauchte Zeit: **10h**\
 Was gemacht:
 - Ausarbeitung des vollumfänglichen Dokumentationskonzepts, der Zielgruppen und Inhaltsformate für das Pflichtenheft
