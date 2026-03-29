@@ -33,3 +33,13 @@ Was gemacht:
 - Reviews bearbeitet
 
 ---
+
+#### Datum: 29.03.2026
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- Issue #114 für Versioning und Code Convention bearbeitet
+- Reviews bearbeitet
+
+---
