@@ -26,3 +26,15 @@ Gebrauchte Zeit: **2h**\
 Was gemacht:
 - Analyse und detaillierte Bewertung von Obfuscator-Tools ProGuard, yGuard und DashO
 - Formatierung der Vergleichstabellen und Formulierung der professionellen Fazits zur Tool-Auswahl für die Projektdokumentation
+
+---
+#### Datum: 31.03.2026
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **1.5h**\
+Was gemacht:
+- Gewichtung der Bewertungskriterien für Test-Automatisierung, KI-Tools und Obfuscator anhand der neuen Projektvorgaben
+- Berechnung der finalen prozentualen Auswertungen für die Tool-Vergleiche
+- Überarbeitung und Aktualisierung der Tabellen für die finale Projektdokumentation
+
+---
