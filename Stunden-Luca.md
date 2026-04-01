@@ -32,3 +32,25 @@ Was gemacht:
 
 ---
 
+
+#### Datum: 30.03.2026
+
+Kategorie nach Kalkulation: Dokumentation    \
+Gebrauchte Zeit:  0.5 Stunden \
+Was gemacht:
+- Review Pull Requests
+
+
+---
+
+
+#### Datum: 31.03.2026
+
+Kategorie nach Kalkulation: Dokumentation    \
+Gebrauchte Zeit:  0.5 Stunden \
+Was gemacht:
+- Review Pull Requests
+
+
+---
+
