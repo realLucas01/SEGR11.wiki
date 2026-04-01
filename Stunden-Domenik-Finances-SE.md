@@ -1,6 +1,6 @@
 Datum: ?
 
-Kategorie nach Kalkulation: Angebotstext/Pflichtenheft/Lastenheft     
+Kategorie nach Kalkulation: Konzeption     
 Gebrauchte Zeit: 5h    
 Was gemacht:
 - Erstellung Kategorien für Angebot
@@ -24,5 +24,17 @@ Was gemacht:
 - Kollaborationstools bewertet
 - Umsetzung Feedback
 - Feedback verfassen, Kontrolle Lesen
+
+---
+
+#### Datum: ##.##.####
+
+Kategorie nach Kalkulation: **#**\
+Gebrauchte Zeit: **#**\
+Was gemacht:
+- #
+- #
+
+---
 
 
