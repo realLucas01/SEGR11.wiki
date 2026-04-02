@@ -74,7 +74,7 @@ Was gemacht:
 #### Datum: 01.04.2026
 
 Kategorie nach Kalkulation: **Dokumentation**\
-Gebrauchte Zeit: **2,5h**\
+Gebrauchte Zeit: **2h15**\
 Was gemacht:
 - Reviews bearbeitet
 - Letzte Schliffe an Entwicklungsumgebung.md
