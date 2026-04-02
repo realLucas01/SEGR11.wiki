@@ -71,3 +71,14 @@ Was gemacht:
 - Dokument entwicklungsumgebung.md (semi) abschließend Formatiert
 
 ---
+#### Datum: 01.04.2026
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **2,5h**\
+Was gemacht:
+- Reviews bearbeitet
+- Letzte Schliffe an Entwicklungsumgebung.md
+- Rechnungen überprüft
+- Wiki gefixt
+
+---
