@@ -54,3 +54,13 @@ Was gemacht:
 
 ---
 
+#### Datum: 08.04.2026
+
+Kategorie nach Kalkulation: Dokumentation/Planung    \
+Gebrauchte Zeit:  1.5 Stunden \
+Was gemacht:
+- Aufteilung Arbeitsgebiete in Issues
+
+
+---
+
