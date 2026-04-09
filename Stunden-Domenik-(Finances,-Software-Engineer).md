@@ -25,7 +25,7 @@ Was gemacht:
 
 ---
 
-#### Datum: ##.##.####
+#### Datum: 02.04.2026
 
 Kategorie nach Kalkulation: **#**\
 Gebrauchte Zeit: **#**\
