@@ -1,4 +1,5 @@
-Datum: ?
+---
+Datum: 15.01.2026
 
 Kategorie nach Kalkulation: Konzeption     
 Gebrauchte Zeit: 5h    
@@ -9,10 +10,7 @@ Was gemacht:
 - Umsetzung von Rückmeldungen
 - Reviews schreiben
 
-
-
-----------------------
-
+---
 
 Datum: 19.03.2026, 26.03.2026
 
