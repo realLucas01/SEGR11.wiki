@@ -7,6 +7,7 @@ Gebrauchte Zeit: 20 \
 Was gemacht:
 - Schreiben des Angebotstextes
 - Reviews, Feinschliff
+- Umsetzung von Feedback
 
 ---
 
@@ -17,6 +18,7 @@ Gebrauchte Zeit: 10\
 Was gemacht:
 - Erstellung der Kalkulation
 - Refinement
+- Pull Request Review
 
 ---
 #### Datum: 15.01.2026
