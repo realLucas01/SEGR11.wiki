@@ -35,13 +35,13 @@ Was gemacht:
 
 ---
 
-#### Datum: ##.##.####
+#### Datum: 03.04.2026
 
-Kategorie nach Kalkulation: **#**\
-Gebrauchte Zeit: **#**\
+Kategorie nach Kalkulation: Dokumentation \
+Gebrauchte Zeit: 1 \
 Was gemacht:
-- #
-- #
+- Review der Pull Requests
+- Feedback verfassen
 
 ---
 
