@@ -3,7 +3,7 @@
 #### Datum: 09.12.2025
 
 Kategorie nach Kalkulation: Konzeption \
-Gebrauchte Zeit: 10 \
+Gebrauchte Zeit: 20 \
 Was gemacht:
 - Schreiben des Angebotstextes
 - Reviews, Feinschliff
