@@ -3,7 +3,7 @@
 #### Datum: 09.12.2025
 
 Kategorie nach Kalkulation: Konzeption \
-Gebrauchte Zeit: 20 \
+Gebrauchte Zeit: 10 \
 Was gemacht:
 - Schreiben des Angebotstextes
 - Reviews, Feinschliff
@@ -14,7 +14,7 @@ Was gemacht:
 #### Datum: ??
 
 Kategorie nach Kalkulation: Konzeption \
-Gebrauchte Zeit: 10\
+Gebrauchte Zeit: 5 \
 Was gemacht:
 - Erstellung der Kalkulation
 - Refinement
@@ -24,7 +24,7 @@ Was gemacht:
 #### Datum: 15.01.2026
 
 Kategorie nach Kalkulation: Konzeption     
-Gebrauchte Zeit: 12h    
+Gebrauchte Zeit: 6h    
 Was gemacht:
 - Erstellung Kategorien für Angebot
 - Strukturierung und Abschätzung
