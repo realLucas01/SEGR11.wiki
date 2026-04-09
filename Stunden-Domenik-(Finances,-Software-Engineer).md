@@ -2,7 +2,7 @@
 #### Datum: 15.01.2026
 
 Kategorie nach Kalkulation: Konzeption     
-Gebrauchte Zeit: 5h    
+Gebrauchte Zeit: 12h    
 Was gemacht:
 - Erstellung Kategorien für Angebot
 - Strukturierung und Abschätzung
@@ -27,6 +27,16 @@ Was gemacht:
 
 #### Datum: 02.04.2026
 
+Kategorie nach Kalkulation: Dokumentation \
+Gebrauchte Zeit: 3 \
+Was gemacht:
+- Formatierung und Feinschliff der Vergleichstabelle an den Kategorien Dokumentation und Kollaboration 
+- Review Pull Requests
+
+---
+
+#### Datum: ##.##.####
+
 Kategorie nach Kalkulation: **#**\
 Gebrauchte Zeit: **#**\
 Was gemacht:
@@ -34,5 +44,4 @@ Was gemacht:
 - #
 
 ---
-
 
