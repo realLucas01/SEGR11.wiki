@@ -1,5 +1,5 @@
 ---
-Datum: 15.01.2026
+#### Datum: 15.01.2026
 
 Kategorie nach Kalkulation: Konzeption     
 Gebrauchte Zeit: 5h    
@@ -12,7 +12,7 @@ Was gemacht:
 
 ---
 
-Datum: 19.03.2026, 26.03.2026
+#### Datum: 19.03.2026, 26.03.2026
 
 Kategorie nach Kalkulation: Entwicklungsumgebung     
 Gebrauchte Zeit: 4h    
