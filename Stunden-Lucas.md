@@ -94,7 +94,7 @@ Was gemacht:
 
 #### Datum: 09.04.2026
 
-Kategorie nach Kalkulation: **Prototyp&Spielkern**\
+Kategorie nach Kalkulation: **Dokumentation**\
 Gebrauchte Zeit: **1h**\
 Was gemacht:
 - Aufsetzen der Grundgerüsts für das Projekt
