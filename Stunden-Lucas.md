@@ -3,7 +3,7 @@
 #### Datum: ?
 
 Kategorie nach Kalkulation: **Konzeption**          
-Gebrauchte Zeit: **12h**          
+Gebrauchte Zeit: **18h**          
 Was gemacht:            
 - Erstellung Pflichtenheft Sektionen 1,2,4 und 5.
 - Zusammenführen der einzelnen Pflichtenheft-Teile.
