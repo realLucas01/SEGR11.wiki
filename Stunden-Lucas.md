@@ -91,3 +91,13 @@ Was gemacht:
 - Repository neu-Strukturiert
 
 ---
+
+#### Datum: 09.04.2026
+
+Kategorie nach Kalkulation: **1,5h**\
+Gebrauchte Zeit: **Prototyp&Spielkern**\
+Was gemacht:
+- Revision der Erfassung unserer Entwicklungsumgebung über "unabhängige Firma"
+- Aufsetzen der Grundgerüsts für das Projekt
+
+---
