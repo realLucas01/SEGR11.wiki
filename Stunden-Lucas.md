@@ -94,10 +94,24 @@ Was gemacht:
 
 #### Datum: 09.04.2026
 
-Kategorie nach Kalkulation: **1,5h**\
-Gebrauchte Zeit: **Prototyp&Spielkern**\
+Kategorie nach Kalkulation: **Prototyp&Spielkern**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Aufsetzen der Grundgerüsts für das Projekt
+
+Kategorie nach Kalkulation: **Prototyp&Spielkern**\
+Gebrauchte Zeit: **30min**\
 Was gemacht:
 - Revision der Erfassung unserer Entwicklungsumgebung über "unabhängige Firma"
-- Aufsetzen der Grundgerüsts für das Projekt
+
+---
+
+#### Datum: 11.04.2026
+
+Kategorie nach Kalkulation: **Prototyp&Spielkern**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- Fixen eines Bugs in der Projektstruktur
+- Einfügen der Package-Struktur
 
 ---
