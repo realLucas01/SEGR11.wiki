@@ -97,7 +97,7 @@ Was gemacht:
 Kategorie nach Kalkulation: **Dokumentation**\
 Gebrauchte Zeit: **1h**\
 Was gemacht:
-- Aufsetzen der Grundgerüsts für das Projekt
+- Aufsetzen des Grundgerüsts für das Projekt
 
 Kategorie nach Kalkulation: **Prototyp&Spielkern**\
 Gebrauchte Zeit: **30min**\
