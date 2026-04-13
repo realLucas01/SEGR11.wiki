@@ -3,7 +3,7 @@
 #### Datum: 09.12.2025
 
 Kategorie nach Kalkulation: Konzeption \
-Gebrauchte Zeit: 10 \
+Gebrauchte Zeit: 4 \
 Was gemacht:
 - Schreiben des Angebotstextes
 - Reviews, Feinschliff
@@ -14,7 +14,7 @@ Was gemacht:
 #### Datum: ??
 
 Kategorie nach Kalkulation: Konzeption \
-Gebrauchte Zeit: 5 \
+Gebrauchte Zeit: 3 \
 Was gemacht:
 - Erstellung der Kalkulation
 - Refinement
@@ -24,20 +24,28 @@ Was gemacht:
 #### Datum: 15.01.2026
 
 Kategorie nach Kalkulation: Konzeption     
-Gebrauchte Zeit: 6h    
+Gebrauchte Zeit: 2    
 Was gemacht:
 - Erstellung Kategorien für Angebot
 - Strukturierung und Abschätzung
+
+---
+
+#### Datum: 26.03.2026
+
+Kategorie nach Kalkulation: **Konzeption**\
+Gebrauchte Zeit: **2**\
+Was gemacht:
 - Absprache für Rollenverteilung
 - Umsetzung von Rückmeldungen
 - Reviews schreiben
 
 ---
 
-#### Datum: 19.03.2026, 26.03.2026
+#### Datum: 19.03.2026
 
 Kategorie nach Kalkulation: Entwicklungsumgebung     
-Gebrauchte Zeit: 4h    
+Gebrauchte Zeit: 4
 Was gemacht:
 - Recherche
 - Dokumentationstools bewertet
@@ -50,7 +58,7 @@ Was gemacht:
 #### Datum: 02.04.2026
 
 Kategorie nach Kalkulation: Dokumentation \
-Gebrauchte Zeit: 3 \
+Gebrauchte Zeit: 1 \
 Was gemacht:
 - Formatierung und Feinschliff der Vergleichstabelle an den Kategorien Dokumentation und Kollaboration 
 - Review Pull Requests
@@ -66,4 +74,3 @@ Was gemacht:
 - Feedback verfassen
 
 ---
-
