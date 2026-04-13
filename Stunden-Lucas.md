@@ -115,3 +115,13 @@ Was gemacht:
 - Einfügen der Package-Struktur
 
 ---
+
+#### Datum: 13.04.2026
+
+Kategorie nach Kalkulation: **Prototyp&Spielkern**\
+Gebrauchte Zeit: **4h**\
+Was gemacht:
+- Blueprints für Klassen und Funktionen erstellt
+- Issues sortiert
+
+---
