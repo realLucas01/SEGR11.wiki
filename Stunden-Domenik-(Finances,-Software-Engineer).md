@@ -32,17 +32,6 @@ Was gemacht:
 
 ---
 
-#### Datum: 26.03.2026
-
-Kategorie nach Kalkulation: **Konzeption**\
-Gebrauchte Zeit: **2**\
-Was gemacht:
-- Absprache für Rollenverteilung
-- Umsetzung von Rückmeldungen
-- Reviews schreiben
-
----
-
 #### Datum: 19.03.2026
 
 Kategorie nach Kalkulation: Entwicklungsumgebung     
@@ -53,6 +42,17 @@ Was gemacht:
 - Kollaborationstools bewertet
 - Umsetzung Feedback
 - Feedback verfassen, Kontrolle Lesen
+
+---
+
+#### Datum: 26.03.2026
+
+Kategorie nach Kalkulation: **Konzeption**\
+Gebrauchte Zeit: **2**\
+Was gemacht:
+- Absprache für Rollenverteilung
+- Umsetzung von Rückmeldungen
+- Reviews schreiben
 
 ---
 
