@@ -64,3 +64,24 @@ Was gemacht:
 
 ---
 
+#### Datum: 11.04.2026
+
+Kategorie nach Kalkulation: Prototyp & Spielkern:    \
+Gebrauchte Zeit:  0.5 Stunden \
+Was gemacht:
+- funktionaler Test des aufgesetzten Projektes auf den eigenen Maschinen und IDEs
+
+
+---
+
+#### Datum: 12.04.2026
+
+Kategorie nach Kalkulation: Prototyp & Spielkern:    \
+Gebrauchte Zeit:  1.5 Stunden \
+Was gemacht:
+- Erweiterung des vorhandenen Projektes durch Packages, Klassen und Funktionen nach dem Klassendiagramm
+- Überblickt verschafft über die Funktionsweise des Backends
+
+
+---
+
