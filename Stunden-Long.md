@@ -53,6 +53,7 @@ Kategorie nach Kalkulation: **Dokumentation**\
 Gebrauchte Zeit: **1h**\
 Was gemacht:
 -Kontrolle der Pull Requests
-- Rückmeldungen schreiben
+-Rückmeldungen schreiben
+-Einteilung der Issues
 
 ---
