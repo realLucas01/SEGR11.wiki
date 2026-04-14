@@ -38,3 +38,21 @@ Was gemacht:
 - Überarbeitung und Aktualisierung der Tabellen für die finale Projektdokumentation
 
 ---
+#### Datum: 06.04.2026
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+-Kontrolle der Pull Requests
+- Rückmeldungen schreiben
+
+---
+#### Datum: 13.04.2026
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+-Kontrolle der Pull Requests
+- Rückmeldungen schreiben
+
+---
