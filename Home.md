@@ -21,7 +21,7 @@ Was gemacht:
 
 \---
 
-## Kategorien nack der Kalkulation
+## Kategorien nach der Kalkulation
 
 - Konzeption
 - Prototyp & Spielkern
