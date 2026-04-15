@@ -84,3 +84,12 @@ Was gemacht:
 - Project Setup, testing
 
 ---
+
+#### Datum: 15.04.2026
+
+Kategorie nach Kalkulation: **Prototyp**\
+Gebrauchte Zeit: **3:45min**\
+Was gemacht:
+- Review PRs
+
+---
