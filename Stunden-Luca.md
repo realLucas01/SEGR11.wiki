@@ -87,10 +87,19 @@ Was gemacht:
 
 #### Datum: 13.04.2026
 
-Kategorie nach Kalkulation: Prototyp & Spielkern:    \
+Kategorie nach Kalkulation: Prototyp & Spielkern    \
 Gebrauchte Zeit:  4 Stunden \
 Was gemacht:
 - Bearbeitung Programm Logik und Fehler sowie Ungenauigkeiten innerhalb des Klassendiagrammes
 - Aufteilung Arbeitspackete
 
+
+---
+
+#### Datum: 15.04.2026
+
+Kategorie nach Kalkulation: Dokumentation/Planung    \
+Gebrauchte Zeit: 1.5 Stunden \
+Was gemacht:
+- Klassendiagramm überarbeitet
 
