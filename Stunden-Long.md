@@ -57,3 +57,16 @@ Was gemacht:
 - Einteilung der Issues
 
 ---
+Datum: 20.04.2026
+Kategorie nach Kalkulation: **Implementierung**\
+Gebrauchte Zeit: **3h**\
+Was gemacht:
+
+- Infrastructure Package angelegt mit BrandingService und LocalizationService (Issues #142, #143, #144)
+- UI Controller implementiert: FourConnectGameController, HelpController, SettingsController (Issues #138, #140, #141)
+- MainMenuController um Navigation zu Help und Settings erweitert (Issue #139)
+- FXML-Dateien erstellt für alle neuen Screens (FourConnectGame.fxml, Help.fxml, Settings.fxml)
+- Sprachdateien angelegt (messages_en.properties, messages_de.properties)
+- App lokal getestet, alle Screens funktionieren
+- Merge-Konflikte auf GitHub aufgelöst
+- Pull Request #200 erstellt
