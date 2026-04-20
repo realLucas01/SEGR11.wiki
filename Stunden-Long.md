@@ -57,7 +57,7 @@ Was gemacht:
 - Einteilung der Issues
 
 ---
-Datum: 20.04.2026
+### Datum: 20.04.2026
 Kategorie nach Kalkulation: **Implementierung**\
 Gebrauchte Zeit: **3h**\
 Was gemacht:
