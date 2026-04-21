@@ -70,3 +70,16 @@ Was gemacht:
 - App lokal getestet, alle Screens funktionieren
 - Merge-Konflikte auf GitHub aufgelöst
 - Pull Request #200 erstellt
+
+---
+
+#### Datum: 21.04.2026
+Kategorie nach Kalkulation: **Implementierung**\
+Gebrauchte Zeit: **1.5h**\
+Was gemacht:
+
+- Tippfehler in BrandingService.java behoben 
+- help.rules Text in messages_en.properties und messages_de.properties verbessert
+- FXML-Dateien aus PR entfernt
+- FourConnectGameController aus PR entfernt da dieser bereits in einem anderen Branch existiert
+
