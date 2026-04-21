@@ -126,6 +126,16 @@ Was gemacht:
 
 ---
 
+#### Datum: 15.04.2026
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **1h30**\
+Was gemacht:
+- erste Funktionen begonnen
+- Rahmenbedingungen und offene edge-cases beim Klassendiagramm gefixt
+
+---
+
 #### Datum: 20.04.2026
 
 Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
