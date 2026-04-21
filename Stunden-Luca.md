@@ -103,3 +103,35 @@ Gebrauchte Zeit: 1.5 Stunden \
 Was gemacht:
 - Klassendiagramm überarbeitet
 
+
+---
+
+#### Datum: 17.04.2026
+
+Kategorie nach Kalkulation: Prototyp & Spielkern        \
+Gebrauchte Zeit: 2.5 Stunden \
+Was gemacht:
+- Arbeiten an den Klassen: GameBoard, Player, Bot Strategy, Position
+
+---
+
+#### Datum: 18.04.2026
+
+Kategorie nach Kalkulation: Prototyp & Spielkern        \
+Gebrauchte Zeit: 5 Stunden \
+Was gemacht:
+- Schwere Bot Strategy ausgearbeitet und implementiert
+- Recherchen über relevante Algorithmen
+- Formatierung bearbeiteter Klassen nach der Code Convention
+
+---
+
+#### Datum: 21.04.2026
+
+Kategorie nach Kalkulation: Dokumentation/Planung         \
+Gebrauchte Zeit: 1 Stunden \
+Was gemacht:
+- aktualisierung des Klassendiagramms
+ 
+
+
