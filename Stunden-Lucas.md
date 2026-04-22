@@ -142,7 +142,16 @@ Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
 Gebrauchte Zeit: **1h30**\
 Was gemacht:
 - Reviews Bearbeitet
-- Organisatorisches
+- Organisatorisches fürs Projekt
+
+---
+
+#### Datum: 21.04.2026
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **2h30**\
+Was gemacht:
+- Implementierung der Game Logic angefangen
 
 ---
 
@@ -151,7 +160,8 @@ Was gemacht:
 Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
 Gebrauchte Zeit: **4h30**\
 Was gemacht:
-- Implementierung der Game Logic
+- Implementierung der Game Logic beendet
 - Hinzufügen von Javadoc
+- Organisatorisches fürs Projekt
 
 ---
