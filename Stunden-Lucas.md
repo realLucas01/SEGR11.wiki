@@ -145,3 +145,13 @@ Was gemacht:
 - Organisatorisches
 
 ---
+
+#### Datum: 22.04.2026
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **4h30**\
+Was gemacht:
+- Implementierung der Game Logic
+- Hinzufügen von Javadoc
+
+---
