@@ -132,10 +132,6 @@ Kategorie nach Kalkulation: Dokumentation/Planung         \
 Gebrauchte Zeit: 1 Stunden \
 Was gemacht:
 - aktualisierung des Klassendiagramms
- 
----
-
-#### Datum: 21.04.2026
 
 Kategorie nach Kalkulation: Prototyp & Spielkern        \
 Gebrauchte Zeit: 1.5 Stunden \
