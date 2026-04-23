@@ -165,3 +165,13 @@ Was gemacht:
 - Organisatorisches fürs Projekt
 
 ---
+
+#### Datum: 23.04.2026
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **1h30**\
+Was gemacht:
+- Reviews
+- Organisatorisch im Bezug auf ein Gruppenmitglied
+
+---
