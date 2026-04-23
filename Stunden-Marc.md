@@ -1,130 +1,93 @@
-#### Datum: 24.03.2026
+#### Datum: 11.12.2025
 
-Kategorie nach Kalkulation: **Konzeption (Spielidee / IFE-Rahmenbedingungen)**  
-Gebrauchte Zeit: **1.5h**  
-Was gemacht:  
-- Einarbeitung in Projektkontext (4-Connect im IFE-System)  
-- Analyse der technischen Rahmenbedingungen (Offline, Sitzmonitor, Eingabe)  
-
----
-
-#### Datum: 25.03.2026
-
-Kategorie nach Kalkulation: **Dokumentation (Technische Dokumentation)**  
-Gebrauchte Zeit: **2h**  
-Was gemacht:  
-- Bearbeitung Lastenheft Kapitel 2–4  
-- Ausformulierung Ausgangssituation und Projektgegenstand  
+Kategorie nach Kalkulation: **Konzeption**\
+Gebrauchte Zeit: **4h**\
+Was gemacht:
+- Erarbeitung der Ausgangssituation sowie des Soll-Konzepts
+- Definition des Projektgegenstandes im Kontext des IFE-Systems
+- Festlegung grundlegender Anforderungen und Systemidee
 
 ---
 
-#### Datum: 26.03.2026
+#### Datum: 12.12.2025
 
-Kategorie nach Kalkulation: **Konzeption (Modusdefinitionen)**  
-Gebrauchte Zeit: **1h**  
-Was gemacht:  
-- Definition der Spielmodi (PvP auf einem Monitor, Einzelspieler gegen Computergegner)  
-- Abgrenzung „Computergegner“ statt „KI“  
-
-Kategorie nach Kalkulation: **Dokumentation (Technische Dokumentation)**  
-Gebrauchte Zeit: **1.5h**  
-Was gemacht:  
-- Überarbeitung funktionale Anforderungen (F1–F10)  
-- Strukturierung und klare Formulierung der Anforderungen  
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **7h**\
+Was gemacht:
+- Ausarbeitung der Kapitel Projektgegenstand und Anforderungen
+- Umfangreiche Formatierung und Strukturierung der Dokumente
+- Überführung der Dokumente von Markdown in PDF
+- Behebung von Formatierungsproblemen (Layout, Abstände, Umbrüche)
 
 ---
 
-#### Datum: 27.03.2026
+#### Datum: 17.01.2026
 
-Kategorie nach Kalkulation: **Dokumentation (Technische Dokumentation)**  
-Gebrauchte Zeit: **1.5h**  
-Was gemacht:  
-- Anpassung nicht-funktionale Anforderungen (Kapitel 6.2)  
-- Vereinheitlichung der Formulierungen  
-
-Kategorie nach Kalkulation: **Konzeption (IFE-Rahmenbedingungen / Schnittstellen)**  
-Gebrauchte Zeit: **1h**  
-Was gemacht:  
-- Ausarbeitung der Produktumgebung  
-- Definition grundlegender Systemintegration ohne technische Details (z. B. keine API-Nennung)  
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **1.5h**\
+Was gemacht:
+- Erstellung eines Logos als Grundlage für die visuelle Gestaltung
+- Festlegung erster Designrichtlinien für das Projekt
 
 ---
 
-#### Datum: 28.03.2026
+#### Datum: 21.01.2026
 
-Kategorie nach Kalkulation: **Konzeption (Bedienkonzept)**  
-Gebrauchte Zeit: **2h**  
-Was gemacht:  
-- Definition der Benutzerführung (Hauptmenü, Modusmenü, Spielscreen)  
-- Festlegung von UI-Elementen (Hilfe, Sprache, Ergebnisanzeige)  
-
----
-
-#### Datum: 29.03.2026
-
-Kategorie nach Kalkulation: **Konzeption (Bedienkonzept)**  
-Gebrauchte Zeit: **2h**  
-Was gemacht:  
-- Erstellung Screenflow-Diagramm zur Darstellung der Navigation  
-- Strukturierung der Screen-Übergänge und Interaktionen  
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- Ausarbeitung des Kapitels Produktfunktionen / Anforderungen
+- Strukturierung und Beschreibung der Anwendungsfälle
 
 ---
 
-#### Datum: 30.03.2026
+#### Datum: 23.01.2026
 
-Kategorie nach Kalkulation: **Konzeption (Bedienkonzept)**  
-Gebrauchte Zeit: **1.5h**  
-Was gemacht:  
-- Modellierung der Spielabläufe (Aktivitätsdiagramm)  
-- Sonderfall „Neue Runde nach Spielende“ ausgearbeitet  
-
-Kategorie nach Kalkulation: **Dokumentation (Technische Dokumentation)**  
-Gebrauchte Zeit: **1h**  
-Was gemacht:  
-- Einbindung der Diagramme in das Pflichtenheft  
-- Ergänzung erklärender Texte  
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **5h**\
+Was gemacht:
+- Überführung der Dokumente von Markdown in PDF
+- Intensiver Feinschliff und Formatierung (Seitenumbrüche, Schrift, Struktur)
+- Anpassung des Layouts an die Abgabeanforderungen
 
 ---
 
-#### Datum: 31.03.2026
+#### Datum: 02.04.2026
 
-Kategorie nach Kalkulation: **Konzeption (Spielidee / Strukturmodell)**  
-Gebrauchte Zeit: **2h**  
-Was gemacht:  
-- Erstellung Klassendiagramm (Struktur des Spiels)  
-- Definition zentraler Komponenten (GameCore, UI, Controller)  
-
-Kategorie nach Kalkulation: **Dokumentation (Technische Dokumentation)**  
-Gebrauchte Zeit: **1h**  
-Was gemacht:  
-- Integration der Diagramme ins Dokument  
-- Korrektur und Überarbeitung von Kapitel 3 und Glossar  
+Kategorie nach Kalkulation: **Konzeption**\
+Gebrauchte Zeit: **4h**\
+Was gemacht:
+- Erstellung von Vergleichstabellen für UML-Tools und UI-Prototyping-Tools
+- Analyse und Bewertung der Tools anhand definierter Kriterien
 
 ---
 
-#### Datum: 01.04.2026
+#### Datum: 03.04.2026
 
-Kategorie nach Kalkulation: **Konzeption (Kostenberechnung / Toolauswahl)**  
-Gebrauchte Zeit: **1.5h**  
-Was gemacht:  
-- Auswahl geeigneter Tools (UI & UML)  
-- Entwicklung eines Bewertungssystems mit Gewichtung  
-
-Kategorie nach Kalkulation: **Dokumentation (Technische Dokumentation)**  
-Gebrauchte Zeit: **2h**  
-Was gemacht:  
-- Erstellung und Formatierung der Vergleichstabellen  
-- Finale Überarbeitung und Layout-Anpassungen  
+Kategorie nach Kalkulation: **Konzeption**\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- Feinschliff der Toolbewertungen durch Einführung eines Punktesystems
+- Gewichtung der Kriterien und finale Bewertung der Tools
 
 ---
 
+#### Datum: 03.04.2026
 
-\---
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **2.5h**\
+Was gemacht:
+- Formatierung der Entwicklungsumgebung-Dokumentation
+- Überführung in PDF und Anpassung an das finale Layout
 
-> [!IMPORTANT]
-> Hinweise:
-- **Alle Tage einzeln, 2 aufeinanderfolgende können wir von mir aus zusammenfassen**
-- **Wenn ihr an einem Tag an mehrere Kategorien gearbeitet habt, dann bitte alle einzeln mit ihren jeweiligen Stunden aufführen**
+---
 
+#### Datum: 08.04.2026
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Finale Prüfung und Upload der Dokumente
+- Vorbereitung der Abgabe
 
 ---
