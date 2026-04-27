@@ -184,3 +184,23 @@ Was gemacht:
 - Meeting
 
 ---
+
+#### Datum: 27.04.2026
+
+Kategorie nach Kalkulation: **Botgegner & Schwierigkeitsstufen**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Reviews bearbeitet
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **20min**\
+Was gemacht:
+- Reviews bearbeitet
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **10min**\
+Was gemacht:
+- Reviews bearbeitet
+
+
+---
