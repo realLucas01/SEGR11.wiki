@@ -175,3 +175,12 @@ Was gemacht:
 - Organisatorisch im Bezug auf ein Gruppenmitglied
 
 ---
+
+#### Datum: 25.04.2026
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Meeting
+
+---
