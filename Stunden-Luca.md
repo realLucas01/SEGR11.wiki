@@ -138,5 +138,23 @@ Gebrauchte Zeit: 1.5 Stunden \
 Was gemacht:
 - Fehlerbehebung Board und BotStrategy
  
+---
+
+#### Datum: 21.04.2026
+
+Kategorie nach Kalkulation: Dokumentation/Planung         \
+Gebrauchte Zeit: 1.5 Stunden \
+Was gemacht:
+- aktualisierung des Klassendiagramms
+- Konvertierung des UML Projektes zu PlantUML
+
+Kategorie nach Kalkulation: Prototyp & Spielkern        \
+Gebrauchte Zeit: 0.5 Stunden \
+Was gemacht:
+- Fehlerbehebung BotStrategy
+- aktualisierung JavaDoc
+ 
+
+
 
 
