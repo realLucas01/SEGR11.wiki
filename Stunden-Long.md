@@ -83,3 +83,53 @@ Was gemacht:
 - FXML-Dateien aus PR entfernt
 - FourConnectGameController aus PR entfernt da dieser bereits in einem anderen Branch existiert
 
+---
+
+#### Datum: 22.04.2026
+Kategorie nach Kalkulation: **Implementierung**\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- `ModeMenuController` hinzugefügt
+- `FourConnectGameController` entfernt da in `currentClassDiagram` gehandelt
+- Namen gefixt und `.idea` Ordner gelöscht
+
+---
+
+#### Datum: 23.04.2026
+Kategorie nach Kalkulation: **Implementierung**\
+Gebrauchte Zeit: **1.5h**\
+Was gemacht:
+- `openHelp()` in `MainMenuController` hinzugefügt
+- `FourConnectGameController` hinzugefügt
+- Fixes nach Review von tamaluc
+
+---
+#### Datum: 24.04.2026
+Kategorie nach Kalkulation: **Implementierung**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Discord-Meeting
+- letzten Fixes besprochen
+
+---
+
+#### Datum: 27.04.2026
+Kategorie nach Kalkulation: **Implementierung**\
+Gebrauchte Zeit: **5h**\
+Was gemacht:
+- initBoard() und updateBoard() in FourConnectGameController implementiert
+- handleColumnInput mit Spalte-voll-Prüfung implementiert
+- handlePlayMode implementiert
+- App.java mit setRootAndGetController erweitert
+- ModeMenuController angepasst um Spielmodus zu übergeben
+- Merge-Konflikte in MainMenuController.java, FourConnectGame.fxml und MainMenu.fxml gelöst
+
+---
+
+#### Datum: 28.04.2026
+Kategorie nach Kalkulation: **Implementierung**\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- Javadoc für alle Dateien hinzugefügt
+- Copyright-Header für alle Dateien
+- PR #198 und PR #208 reviewt
