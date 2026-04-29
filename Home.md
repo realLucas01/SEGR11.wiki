@@ -17,7 +17,7 @@ Was gemacht:
 > [!IMPORTANT]
 > Hinweise:
 - **Alle Tage einzeln, 2 aufeinanderfolgende können wir von mir aus zusammenfassen**
-- **Wenn ihr an einem Tag an mehrere Kategorien gearbeitet habt, dann bitte alle einzeln mit ihren jeweiligen Stunden aufführen**
+- **Wenn ihr an einem Tag an mehrere Kategorien gearbeitet habt, dann bitte alle einzeln mit ihren jeweiligen Stunden aufführen, und das bitte innerhalb von dem Block des Datums an dem ihr sie bearbeitet habt**
 
 \---
 
