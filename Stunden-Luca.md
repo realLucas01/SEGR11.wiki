@@ -149,11 +149,21 @@ Was gemacht:
 - Konvertierung des UML Projektes zu PlantUML
 
 Kategorie nach Kalkulation: Prototyp & Spielkern        \
-Gebrauchte Zeit: 0.5 Stunden \
+Gebrauchte Zeit: 1.5 Stunden \
 Was gemacht:
 - Fehlerbehebung BotStrategy
 - aktualisierung JavaDoc
  
+---
+
+#### Datum: 29.04.2026
+
+Kategorie nach Kalkulation: Stabilisierung & Integration        \
+Gebrauchte Zeit: 3 Stunden \
+Was gemacht:
+- Fehlersuche und Behebung
+
+
 
 
 
