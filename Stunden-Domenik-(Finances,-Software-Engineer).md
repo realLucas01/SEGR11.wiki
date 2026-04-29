@@ -117,6 +117,7 @@ Gebrauchte Zeit: 0.5 \
 Was gemacht: \
 - Bugfixes
 - Reviews
+- Umsetzung der Anmerkungen
 
 ---
 #### Datum: 25.04.2026
@@ -125,14 +126,16 @@ Kategorie nach Kalkulation: UI/UX Nutzerführung \
 Gebrauchte Zeit: 1 \
 Was gemacht: \
 - Meeting, Abgleich der Funktionen
+- Umsetzung der Anmerkungen
 
 ---
 #### Datum: 28.04.2026
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
 Gebrauchte Zeit: 0.5 \
-Was gemacht: \
+Was gemacht:
 - Bugfixes
 - Reviews
+- Umsetzung der Anmerkungen
 
 ---
