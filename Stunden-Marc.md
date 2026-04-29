@@ -91,3 +91,33 @@ Was gemacht:
 - Vorbereitung der Abgabe
 
 ---
+
+#### Datum: 28.04.2026
+
+Kategorie nach Kalkulation: **Einarbeitung / Entwicklung**  
+Gebrauchte Zeit: **2 Stunden**  
+Was gemacht:
+- Erste Einarbeitung in CSS in Kombination mit JavaFX/FXML
+- Grundlegendes Verständnis für JavaFX-CSS (Unterschiede zu Web-CSS)
+- Erste Styling-Versuche im Projekt (Farben, Schrift, Buttons)
+- Beginn mit Bugfixing im Projekt (wurde größtenteils parallel durch Teammitglieder erledigt)
+
+---
+
+#### Datum: 29.04.2026
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**  
+Gebrauchte Zeit: **4 Stunden**  
+Was gemacht:
+- Fehleranalyse und Behebung eines FXML-Event-Handler-Problems (`onAction`)
+- Strukturierung und Vereinheitlichung von CSS-Klassen (Buttons, Texte, Layouts)
+- Entfernen von Inline-Styles und Umstellung auf zentrale `style.css`
+- Aufbau einer sauberen CSS-Struktur (Basis, Layouts, Buttons, Help-Screen)
+- Umsetzung und Styling der Help-/Rules-Seite in FXML
+- Layout-Anpassungen im Game-Screen (HBox für Button-Anordnung)
+- Einführung eines skalierbaren Theme-Systems für verschiedene UI-Designs (Airline-Branding)
+
+---
+
+
+
