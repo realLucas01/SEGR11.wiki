@@ -89,9 +89,9 @@ Was gemacht:
 Kategorie nach Kalkulation: **Implementierung**\
 Gebrauchte Zeit: **2h**\
 Was gemacht:
-- `ModeMenuController` hinzugefügt
-- `FourConnectGameController` entfernt da in `currentClassDiagram` gehandelt
-- Namen gefixt und `.idea` Ordner gelöscht
+- ModeMenuController hinzugefügt
+- FourConnectGameController entfernt da in currentClassDiagram gehandelt
+- Namen gefixt und .idea Ordner gelöscht
 
 ---
 
@@ -99,8 +99,8 @@ Was gemacht:
 Kategorie nach Kalkulation: **Implementierung**\
 Gebrauchte Zeit: **1.5h**\
 Was gemacht:
-- `openHelp()` in `MainMenuController` hinzugefügt
-- `FourConnectGameController` hinzugefügt
+- openHelp() in MainMenuController hinzugefügt
+- FourConnectGameController hinzugefügt
 - Fixes nach Review von tamaluc
 
 ---
