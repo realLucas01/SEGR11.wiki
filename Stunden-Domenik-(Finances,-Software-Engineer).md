@@ -93,3 +93,46 @@ Was gemacht:
 - Review PRs
 
 ---
+#### Datum: 18.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung
+Gebrauchte Zeit: 2
+Was gemacht:
+- Schreiben aller Screens
+- Compilerfehler fixing
+
+---
+#### Datum: 20.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung
+Gebrauchte Zeit: 0.5
+Was gemacht:
+- Bugfixes
+
+---
+#### Datum: 23.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung
+Gebrauchte Zeit: 0.5
+Was gemacht:
+- Bugfixes
+- Reviews
+
+---
+#### Datum: 25.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung
+Gebrauchte Zeit: 1
+Was gemacht:
+- Meeting, Abgleich der Funktionen
+
+---
+#### Datum: 28.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung
+Gebrauchte Zeit: 0.5
+Was gemacht:
+- Bugfixes
+- Reviews
+
+---
