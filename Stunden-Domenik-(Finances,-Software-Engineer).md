@@ -97,7 +97,7 @@ Was gemacht:
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
 Gebrauchte Zeit: 2 \
-Was gemacht: \
+Was gemacht:
 - Schreiben aller Screens
 - Compilerfehler fixing
 
@@ -106,7 +106,7 @@ Was gemacht: \
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
 Gebrauchte Zeit: 0.5 \
-Was gemacht: \
+Was gemacht:
 - Bugfixes
 
 ---
@@ -114,7 +114,7 @@ Was gemacht: \
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
 Gebrauchte Zeit: 0.5 \
-Was gemacht: \
+Was gemacht:
 - Bugfixes
 - Reviews
 - Umsetzung der Anmerkungen
@@ -124,7 +124,7 @@ Was gemacht: \
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
 Gebrauchte Zeit: 1 \
-Was gemacht: \
+Was gemacht:
 - Meeting, Abgleich der Funktionen
 - Umsetzung der Anmerkungen
 
