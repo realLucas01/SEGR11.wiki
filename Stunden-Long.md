@@ -133,3 +133,15 @@ Was gemacht:
 - Javadoc für alle Dateien hinzugefügt
 - Copyright-Header für alle Dateien
 - PR #198 und PR #208 reviewt
+---
+#### Datum: 30.04.2026
+Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- Settings Fehlermeldung gefixt
+- GameSessionService implementiert um Spielmodus und laufendes Spiel zu speichern
+- Help-Navigation gefixt - zurück navigiert zum richtigen Screen
+- Laufendes Spiel bleibt erhalten wenn man Help öffnet
+- Statuslabel "Spiel läuft" entfernt
+- Bugs in FourConnectGame.dropDisc() und restart() gemeldet
+---
