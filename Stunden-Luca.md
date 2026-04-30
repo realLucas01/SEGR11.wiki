@@ -163,6 +163,22 @@ Gebrauchte Zeit: 3 Stunden \
 Was gemacht:
 - Fehlersuche und Behebung
 
+---
+
+#### Datum: 30.04.2026
+
+Kategorie nach Kalkulation: Botgegner & Schwierigkeitsstufen       \
+Gebrauchte Zeit: 2 Stunden \
+Was gemacht:
+- Fehlersuche und Behebung eines logischen Fehlers, des schweren Botes. Sowie anschliessende Testung.
+
+
+Kategorie nach Kalkulation: Stabilisierung & Integration       \
+Gebrauchte Zeit: 2 Stunden \
+Was gemacht:
+- integration der Bot Strategien in die vorhandenen Controller und Game Klassen
+- Anpassung der Klasse an die geänderte checkWin() Parameter
+
 
 
 
