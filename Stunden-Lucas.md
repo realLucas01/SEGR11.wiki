@@ -202,5 +202,23 @@ Gebrauchte Zeit: **10min**\
 Was gemacht:
 - Reviews bearbeitet
 
+---
+
+#### Datum: 29.04.2026
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- getPlayers() hinzugefügt
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Programm getestet und Probleme in Issue gesammelt
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Erster Draft vom Projektbegleitenden Bericht bearbeitet
 
 ---
