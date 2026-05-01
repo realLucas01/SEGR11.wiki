@@ -179,6 +179,16 @@ Was gemacht:
 - integration der Bot Strategien in die vorhandenen Controller und Game Klassen
 - Anpassung der Klasse an die geänderte checkWin() Parameter
 
+---
+
+#### Datum: 01.05.2026
+
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 0.5 Stunden \
+Was gemacht:
+- Einrichtung der Test Umgebung und Erstellung einer Beispiel Test Klasse  
+
+
 
 
 
