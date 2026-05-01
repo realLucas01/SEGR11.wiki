@@ -275,11 +275,18 @@ Gebrauchte Zeit: **1h15**\
 Was gemacht:
 - Reviews bearbeitet
 - weitere Kommunikation in Issue bezüglich bugs
+- Grundlagen für weitere Modularisierung
 
 Kategorie nach Kalkulation: **Botgegner & Schwierigkeitsstufen**\
 Gebrauchte Zeit: **15min**\
 Was gemacht:
 - Review Approved
 - 7mal gegen den Hardbot verloren und einmal unentschieden :')
+
+Kategorie nach Kalkulation: **Dokumentation**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Huh?? Warum muss ich für Plant UML Code schreiben?? Ich dachte das ist so schön Drag&Drop 😢
+- Klassendiagramm für korrekt modularisierte UI Controller
 
 ---
