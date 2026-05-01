@@ -267,3 +267,19 @@ Was gemacht:
 - Kommunikation und Unterstützung bezügl. Fehler
 
 ---
+
+#### Datum: 01.05.2026
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **1h15**\
+Was gemacht:
+- Reviews bearbeitet
+- weitere Kommunikation in Issue bezüglich bugs
+
+Kategorie nach Kalkulation: **Botgegner & Schwierigkeitsstufen**\
+Gebrauchte Zeit: **15min**\
+Was gemacht:
+- Review Approved
+- 7mal gegen den Hardbot verloren und einmal unentschieden :')
+
+---
