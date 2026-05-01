@@ -204,6 +204,25 @@ Was gemacht:
 
 ---
 
+#### Datum: 28.04.2026
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Reviews bearbeitet
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Reviews bearbeitet
+
+Kategorie nach Kalkulation: **Botgegner & Schwierigkeitsstufen**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Reviews bearbeitet
+
+---
+
 #### Datum: 29.04.2026
 
 Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
@@ -220,5 +239,31 @@ Kategorie nach Kalkulation: **Dokumentation**\
 Gebrauchte Zeit: **1h**\
 Was gemacht:
 - Erster Draft vom Projektbegleitenden Bericht bearbeitet
+
+---
+
+#### Datum: 30.04.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **2h30**\
+Was gemacht:
+- Issues für Meilenstein VI erstellt
+- Offene Fragen bezüglich Abgabe und Dokumenten gestellt
+- Probleme bezügl. Gruppenmitglied bearbeitet
+
+Kategorie nach Kalkulation: **Botgegner & Schwierigkeitsstufen**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Bei bugfixing geholfen
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- restart() gefixt und edgecase in dropDisc() hinzugefügt
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Kommunikation und Unterstützung bezügl. Fehler
 
 ---
