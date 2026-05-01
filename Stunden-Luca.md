@@ -188,7 +188,10 @@ Gebrauchte Zeit: 0.5 Stunden \
 Was gemacht:
 - Einrichtung der Test Umgebung und Erstellung einer Beispiel Test Klasse  
 
-
+Kategorie nach Kalkulation: Dokumentation/Planung         \
+Gebrauchte Zeit: 1.0 Stunden \
+Was gemacht:
+- aktualisierung des Klassendiagramms
 
 
 
