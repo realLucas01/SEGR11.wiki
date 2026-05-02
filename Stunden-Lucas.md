@@ -290,3 +290,13 @@ Was gemacht:
 - Klassendiagramm für korrekt modularisierte UI Controller
 
 ---
+
+#### Datum: 02.05.2026
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- getCurrentPlayerIndex() hinzugefügt
+- weitere Kommunikation bezügl. PR und Issues
+
+---
