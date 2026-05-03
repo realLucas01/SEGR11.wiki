@@ -300,3 +300,24 @@ Was gemacht:
 - weitere Kommunikation bezügl. PR und Issues
 
 ---
+
+#### Datum: 03.05.2026
+
+Kategorie nach Kalkulation: **Gameplay-Implementierungen**\
+Gebrauchte Zeit: **15min**\
+Was gemacht:
+- FourConnectGame zum Singleton umgewandelt
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- Unterstützung und Kommunikation in PR und Issues
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **3h**\
+Was gemacht:
+- Mehrere Prügeleien mit maven bezüglich JavaDoc und dem Build des Programms
+- angefangen Project Build zu bugfixen
+- angefangen JavaDoc zu bugfixen
+
+---
