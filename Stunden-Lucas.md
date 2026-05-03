@@ -314,10 +314,10 @@ Was gemacht:
 - Unterstützung und Kommunikation in PR und Issues
 
 Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
-Gebrauchte Zeit: **3h**\
+Gebrauchte Zeit: **3h15**\
 Was gemacht:
 - Mehrere Prügeleien mit maven bezüglich JavaDoc und dem Build des Programms
 - angefangen Project Build zu bugfixen
-- angefangen JavaDoc zu bugfixen
+- JavaDoc Setup Complete
 
 ---
