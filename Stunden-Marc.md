@@ -109,7 +109,6 @@ Was gemacht:
 Kategorie nach Kalkulation: **UI/UX Nutzerführung**  
 Gebrauchte Zeit: **4 Stunden**  
 Was gemacht:
-- Fehleranalyse und Behebung eines FXML-Event-Handler-Problems (`onAction`)
 - Strukturierung und Vereinheitlichung von CSS-Klassen (Buttons, Texte, Layouts)
 - Entfernen von Inline-Styles und Umstellung auf zentrale `style.css`
 - Aufbau einer sauberen CSS-Struktur (Basis, Layouts, Buttons, Help-Screen)
