@@ -332,3 +332,18 @@ Was gemacht:
 - Issues bewerten und verteilen da keine weitere Meldung von Marc
 
 ---
+
+#### Datum: 04.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- Probleme bezügl. Gruppenmitglied verwalten
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Kommunikation bezügl. aufgaben
+- Reviews
+
+---
