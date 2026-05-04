@@ -213,9 +213,14 @@ Was gemacht:
 
 
 Kategorie nach Kalkulation: Dokumentation & Abnahme      \
-Gebrauchte Zeit: 4 Stunden \
+Gebrauchte Zeit: 4.5 Stunden \
 Was gemacht:
 - Build Skript mit Automatisierungen erweitert 
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung      \
+Gebrauchte Zeit: 1 Stunden \
+Was gemacht:
+- Reviews bearbeitet
 
 
 
