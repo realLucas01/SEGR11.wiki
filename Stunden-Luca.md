@@ -213,9 +213,10 @@ Was gemacht:
 
 
 Kategorie nach Kalkulation: Dokumentation & Abnahme      \
-Gebrauchte Zeit: 4.5 Stunden \
+Gebrauchte Zeit: 7.0 Stunden \
 Was gemacht:
 - Build Skript mit Automatisierungen erweitert 
+- Pro Guard Obfuscator hinzugefügt
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung      \
 Gebrauchte Zeit: 1 Stunden \
