@@ -193,6 +193,30 @@ Gebrauchte Zeit: 1.0 Stunden \
 Was gemacht:
 - aktualisierung des Klassendiagramms
 
+---
+
+#### Datum: 03.05.2026
+
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 2 Stunden \
+Was gemacht:
+- Arbeiten an UnitTests für Bot, Position und Player
+
+---
+
+#### Datum: 04.05.2026
+
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 1.5 Stunden \
+Was gemacht:
+- Weitere arbeiten an den UnitTests für Bot und Position
+
+
+Kategorie nach Kalkulation: Dokumentation & Abnahme      \
+Gebrauchte Zeit: 4 Stunden \
+Was gemacht:
+- Build Skript mit Automatisierungen erweitert 
+
 
 
 
