@@ -240,6 +240,11 @@ Gebrauchte Zeit: **1h**\
 Was gemacht:
 - Erster Draft vom Projektbegleitenden Bericht bearbeitet
 
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- Probleme bezügl. Teammitglied dokumentieren
+
 ---
 
 #### Datum: 30.04.2026
@@ -319,5 +324,11 @@ Was gemacht:
 - Mehrere Prügeleien mit maven bezüglich JavaDoc und dem Build des Programms
 - angefangen Project Build zu bugfixen
 - JavaDoc Setup Complete
+
+Kategorie nach Kalkulation: **Risikobewertung**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Nachrichten in Gruppe
+- Issues bewerten und verteilen da keine weitere Meldung von Marc
 
 ---
