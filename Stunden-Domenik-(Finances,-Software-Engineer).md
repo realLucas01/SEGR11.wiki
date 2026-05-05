@@ -129,6 +129,15 @@ Was gemacht:
 - Umsetzung der Anmerkungen
 
 ---
+
+#### Datum: 27.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung \
+Gebrauchte Zeit: 0.5 \
+Was gemacht:
+- Umsetzung Feedback
+
+---
 #### Datum: 28.04.2026
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
@@ -137,6 +146,16 @@ Was gemacht:
 - Bugfixes
 - Reviews
 - Umsetzung der Anmerkungen
+
+---
+
+#### Datum: 29.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung \
+Gebrauchte Zeit: 1 \
+Was gemacht:
+- Hotfix von Schussel Fehlern
+- Review von Luca's code
 
 ---
 #### Datum: 04.05.2026
