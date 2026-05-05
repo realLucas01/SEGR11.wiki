@@ -139,3 +139,41 @@ Was gemacht:
 - Umsetzung der Anmerkungen
 
 ---
+#### Datum: 04.05.26
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **6**\
+Was gemacht:
+- Bugfixes
+- Feinschliff des UI
+- Reviews abgearbeitet
+
+---
+
+#### Datum: 04.05.26
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **1**\
+Was gemacht:
+- Schreiben der Anwenderdoku
+
+---
+
+#### Datum: 04.05.26
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff, UI/UX Nutzerführung**\
+Gebrauchte Zeit: **2**\
+Was gemacht:
+- Bugfixes
+- Fixing Eclipse
+
+---
+#### Datum: 05.05.26
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **3**\
+Was gemacht:
+- Hinzufügen der Main Menü Help fxml
+- Fixing Eclipse
+
+---
