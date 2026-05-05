@@ -347,3 +347,28 @@ Was gemacht:
 - Reviews
 
 ---
+
+#### Datum: 05.05.2026
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **3h45**\
+Was gemacht:
+- DevDoku erstellt
+- Reviews bearbeitet
+- an Projektbegleitendem Bericht gearbeitet
+- Diverse Tests mit Buildscript und dazugehörigen Artefakten
+
+Kategorie nach Kalkulation: **Risikobewertung**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- Überblick über Projektfortschritt verschafft
+- Probleme bezügl. Gruppenmitglied verwalten
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **1h15**\
+Was gemacht:
+- Tests mit Eclipse-Coverage Tool
+- Reviews bearbeitet
+- weitere Kommunikation in Issues/PR bezügl. Bugs
+
+---
