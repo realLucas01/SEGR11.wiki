@@ -139,7 +139,7 @@ Was gemacht:
 - Umsetzung der Anmerkungen
 
 ---
-#### Datum: 04.05.26
+#### Datum: 04.05.2026
 
 Kategorie nach Kalkulation: **Testphase & Feinschliff**\
 Gebrauchte Zeit: **6**\
@@ -150,7 +150,7 @@ Was gemacht:
 
 ---
 
-#### Datum: 04.05.26
+#### Datum: 04.05.2026
 
 Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
 Gebrauchte Zeit: **1**\
@@ -159,7 +159,7 @@ Was gemacht:
 
 ---
 
-#### Datum: 04.05.26
+#### Datum: 04.05.2026
 
 Kategorie nach Kalkulation: **Testphase & Feinschliff, UI/UX Nutzerführung**\
 Gebrauchte Zeit: **2**\
@@ -168,7 +168,7 @@ Was gemacht:
 - Fixing Eclipse
 
 ---
-#### Datum: 05.05.26
+#### Datum: 05.05.2026
 
 Kategorie nach Kalkulation: **Testphase & Feinschliff**\
 Gebrauchte Zeit: **3**\
