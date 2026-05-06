@@ -93,6 +93,7 @@ Was gemacht:
 - Review PRs
 
 ---
+
 #### Datum: 18.04.2026
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
@@ -102,6 +103,7 @@ Was gemacht:
 - Compilerfehler fixing
 
 ---
+
 #### Datum: 20.04.2026
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
@@ -110,6 +112,17 @@ Was gemacht:
 - Bugfixes
 
 ---
+
+#### Datum: 21.04.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung \
+Gebrauchte Zeit: 1 \
+Was gemacht:
+- Fixing von Eclipse
+- Umsetzung von Feedback/Requested Changes
+
+---
+
 #### Datum: 23.04.2026
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
@@ -120,6 +133,7 @@ Was gemacht:
 - Umsetzung der Anmerkungen
 
 ---
+
 #### Datum: 25.04.2026
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
@@ -138,6 +152,7 @@ Was gemacht:
 - Umsetzung Feedback
 
 ---
+
 #### Datum: 28.04.2026
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung \
@@ -158,6 +173,26 @@ Was gemacht:
 - Review von Luca's code
 
 ---
+
+#### Datum: 02.05.2026
+
+Kategorie nach Kalkulation: **Botgegner & Schwierigkeitsstufen**\
+Gebrauchte Zeit: **0.5**\
+Was gemacht:
+- Review PRs
+
+---
+
+#### Datum: 03.05.2026
+
+Kategorie nach Kalkulation: **idk**\
+Gebrauchte Zeit: **2**\
+Was gemacht:
+- Versuch Eclipse und Maven zu fixen
+- Scenebuilder gefixed und dann drauf gepfiffen weil es doch nicht gefixed war
+
+---
+
 #### Datum: 04.05.2026
 
 Kategorie nach Kalkulation: **Testphase & Feinschliff**\
@@ -187,6 +222,7 @@ Was gemacht:
 - Fixing Eclipse
 
 ---
+
 #### Datum: 05.05.2026
 
 Kategorie nach Kalkulation: **Testphase & Feinschliff**\
@@ -194,5 +230,18 @@ Gebrauchte Zeit: **3**\
 Was gemacht:
 - Hinzufügen der Main Menü Help fxml
 - Fixing Eclipse
+
+---
+
+#### Datum: 06.05.2026
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff** \
+Gebrauchte Zeit: **4** \
+Was gemacht:
+- Hinzufügen versch. Sprachen in .properties
+- Schreiben bzw. verfeinern der Tests
+- Reviews Bearbeiten
+- Allg. Bugfixes
+- Aktualisieren meines Wikis
 
 ---
