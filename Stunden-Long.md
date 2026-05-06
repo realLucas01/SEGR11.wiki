@@ -179,9 +179,9 @@ Was gemacht:
 - Spielstand Bug gefixt - endGame() in handlePlayMode() vor neuem Spiel
 - Fullscreen beim Start hinzugefügt
 
-#### Datum: 04.05.2026
+#### Datum: 05.05.2026
 Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
-Gebrauchte Zeit: **1h**\
+Gebrauchte Zeit: **1.5h**\
 - MainHelpController erstellt für allgemeine Hilfe im Hauptmenü
 - Admindoku aktualisiert mit Build-Script Informationen und final/ Ordner
 
