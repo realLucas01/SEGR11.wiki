@@ -118,5 +118,51 @@ Was gemacht:
 
 ---
 
+#### Datum: 04.05.2026
 
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **2,5 h**\
+Was gemacht:
+- Aktivitätsdiagramm der Spielrunde überarbeitet und auf den eigentlichen Spielablauf reduziert
+- Hilfescreen, Navigation und zusätzliche UI-Abläufe aus dem Diagramm entfernt
+- Anwendungsfalldiagramm überarbeitet und UML-Struktur fachlich abgestimmt
+- Akteure, Include-/Extend-Beziehungen und Use-Case-Struktur angepasst
+
+---
+
+#### Datum: 05.05.2026
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **2,0 h**\
+Was gemacht:
+- Sequenzdiagramm „Spielzug ausführen“ erstellt und an die tatsächliche Klassen- und Methodenstruktur angepasst
+- Bot-Spielzug und Spielstatus-Logik ergänzt
+
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
+Gebrauchte Zeit: **1,5 h**\
+Was gemacht:
+- Klassendiagramm mit aktuellem Codebestand abgeglichen
+- Veraltete Methoden, falsche Signaturen und Klassenbeziehungen identifiziert und korrigiert
+
+---
+
+#### Datum: 06.05.2026
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **3,5 h**\
+Was gemacht:
+- Klassendiagramm um zusätzliche Infrastruktur- und Controller-Klassen erweitert
+- Beziehungen zwischen App- und Controller-Klassen ergänzt
+- Layout und Struktur der UML-Diagramme in PlantUML optimiert
+- Abstände, Pfeilführung und Paketstruktur angepasst
+- Kapitel 6 und 8 des Pflichtenhefts anhand der aktuellen Entwickler- und Administrationsdokumentation überarbeitet
+- Angaben zu Maven-Buildprozess, verwendeten Tools, Code-Conventions und Dokumentationsartefakten aktualisiert
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **0,5 h**\
+Was gemacht:
+- Versions- und Toolangaben zwischen Pflichtenheft und Projektdokumentation abgeglichen
+- Formulierungen zu Qualitätssicherung, Tests und Code-Conventions vereinheitlicht
+
+---
 
