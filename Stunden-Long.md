@@ -145,3 +145,44 @@ Was gemacht:
 - Statuslabel "Spiel läuft" entfernt
 - Bugs in FourConnectGame.dropDisc() und restart() gemeldet
 ---
+
+#### Datum: 02.05.2026
+Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
+Gebrauchte Zeit: **5h**\
+Was gemacht:
+- GameSessionService vereinfacht - getPlayerOne(), getPlayerTwo(), setPlayers() entfernt
+- Package UIGameController umbenannt zu UIFourConnectController
+- GameSessionService komplett entfernt - ersetzt durch FourConnectGame.getInstance() und previousScreen als statische Variable in - FourConnectGameController
+- HelpController zu Interface umgewandelt
+- EndScreenController zu Interface umgewandelt
+- FourConnectHelpController neu erstellt
+- FourConnectEndScreenController neu erstellt
+- ModeMenuController umbenannt zu FourConnectModeMenuController und ins UIFourConnectController Package verschoben
+- Merge-Konflikte gelöst
+
+#### Datum: 03.05.2026
+Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
+Gebrauchte Zeit: **3h**\
+Was gemacht:
+- Lokalisierung implementiert - ResourceBundle in App.java eingebunden
+- Alle FXML-Dateien auf %schlüssel umgestellt
+- Properties-Dateien mit allen neuen Schlüsseln aktualisiert
+- SettingsController angepasst - Sprache wird beim Wechsel neu geladen
+- Admindoku erstellt
+
+#### Datum: 04.05.2026
+Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- "Dran: Spieler X" Label implementiert mit getCurrentPlayerIndex()
+- Play Again Bug gefixt - endGame() vor handlePlayMode()
+- Spielstand Bug gefixt - endGame() in handlePlayMode() vor neuem Spiel
+- Fullscreen beim Start hinzugefügt
+
+#### Datum: 04.05.2026
+Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
+Gebrauchte Zeit: **1h**\
+- MainHelpController erstellt für allgemeine Hilfe im Hauptmenü
+- Admindoku aktualisiert mit Build-Script Informationen und final/ Ordner
+
+
