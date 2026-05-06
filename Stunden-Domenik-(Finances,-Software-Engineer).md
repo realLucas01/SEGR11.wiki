@@ -201,6 +201,7 @@ Was gemacht:
 - Bugfixes
 - Feinschliff des UI
 - Reviews abgearbeitet
+- Umsetzung Feedback
 
 ---
 
