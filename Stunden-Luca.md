@@ -239,7 +239,7 @@ Was gemacht:
 - Diagramm Review
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung      \
-Gebrauchte Zeit: 2 Stunden \
+Gebrauchte Zeit: 2.5 Stunden \
 Was gemacht:
 - Reviews bearbeitet
 
