@@ -223,6 +223,27 @@ Gebrauchte Zeit: 1 Stunden \
 Was gemacht:
 - Reviews bearbeitet
 
+---
+#### Datum: 06.05.2026
+
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 1.5 Stunden \
+Was gemacht:
+- Letzte Unit Tests für Position
+- Reviews
+
+
+Kategorie nach Kalkulation: Dokumentation/Planung               \
+Gebrauchte Zeit: 1.5 Stunden \
+Was gemacht:
+- aktualisierung Klassendiagramm
+- Diagramm Review
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung      \
+Gebrauchte Zeit: 1 Stunden \
+Was gemacht:
+- Reviews bearbeitet
+
 
 
 
