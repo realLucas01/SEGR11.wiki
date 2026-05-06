@@ -211,7 +211,6 @@ Gebrauchte Zeit: 1.5 Stunden \
 Was gemacht:
 - Weitere arbeiten an den UnitTests für Bot und Position
 
-
 Kategorie nach Kalkulation: Dokumentation & Abnahme      \
 Gebrauchte Zeit: 7.0 Stunden \
 Was gemacht:
@@ -234,13 +233,13 @@ Was gemacht:
 
 
 Kategorie nach Kalkulation: Dokumentation/Planung               \
-Gebrauchte Zeit: 1.5 Stunden \
+Gebrauchte Zeit: 2.5 Stunden \
 Was gemacht:
 - aktualisierung Klassendiagramm
 - Diagramm Review
 
 Kategorie nach Kalkulation: UI/UX Nutzerführung      \
-Gebrauchte Zeit: 1 Stunden \
+Gebrauchte Zeit: 2 Stunden \
 Was gemacht:
 - Reviews bearbeitet
 
