@@ -160,6 +160,8 @@ Was gemacht:
 - ModeMenuController umbenannt zu FourConnectModeMenuController und ins UIFourConnectController Package verschoben
 - Merge-Konflikte gelöst
 
+---
+
 #### Datum: 03.05.2026
 Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
 Gebrauchte Zeit: **3h**\
@@ -170,6 +172,8 @@ Was gemacht:
 - SettingsController angepasst - Sprache wird beim Wechsel neu geladen
 - Admindoku erstellt
 
+---
+
 #### Datum: 04.05.2026
 Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
 Gebrauchte Zeit: **2h**\
@@ -179,9 +183,11 @@ Was gemacht:
 - Spielstand Bug gefixt - endGame() in handlePlayMode() vor neuem Spiel
 - Fullscreen beim Start hinzugefügt
 
+---
+
 #### Datum: 05.05.2026
 Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
-Gebrauchte Zeit: **1.5h**\
+Gebrauchte Zeit: **2h**\
 - MainHelpController erstellt für allgemeine Hilfe im Hauptmenü
 - Admindoku aktualisiert mit Build-Script Informationen und final/ Ordner
 
