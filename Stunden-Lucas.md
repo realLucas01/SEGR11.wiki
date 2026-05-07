@@ -372,3 +372,37 @@ Was gemacht:
 - weitere Kommunikation in Issues/PR bezügl. Bugs
 
 ---
+
+#### Datum: 06.05.2026
+
+Kategorie nach Kalkulation: **UI/UX Nutzerführung**\
+Gebrauchte Zeit: **1h45**\
+Was gemacht:
+- Teammitglied bei Problemen mit Entwicklungsumgebung helfen
+- Teammitglied bei Problemen mit Mergekonflikten helfen
+- Mergekonflikt in PR gelöst
+- Reviews bearbeitet
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **3h15**\
+Was gemacht:
+- Reviews beabeitet
+- Tests verschiedener Branches ausgeführt um Überblick über Test-Coverage zu erhalten
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **3h**\
+Was gemacht:
+- Reviews bearbeitet
+- Fixes in DevDoku
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **4h15**\
+Was gemacht:
+- Textuelle Version für projektbegleitenden Bericht erstellt
+- Organisation
+- Meinungen eingeholt
+- Verwaltung Teammitglied
+- Stunden für Bericht aus Wikis zusammen compiled und versucht sie auf die Kategorien zu übertragen
+- Projektbegleitender Bericht fertiggestelt
+
+---
