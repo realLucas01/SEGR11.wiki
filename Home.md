@@ -1,5 +1,8 @@
 Die nun neue Homepage für unser Repository!
 
+> [!CAUTION]
+> Alles was jetzt noch am Programm(also in java_projekt) geändert wird läuft unter der Kategorie: **Stabilisierung & Integration**
+
 ## Template und Hinweise für die Stundenerfassung
 
 \---\
