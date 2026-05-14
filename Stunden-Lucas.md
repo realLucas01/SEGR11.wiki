@@ -406,3 +406,50 @@ Was gemacht:
 - Projektbegleitender Bericht fertiggestelt
 
 ---
+
+#### Datum: 07.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **2h**\
+Was gemacht:
+- Diskussion mit Müller und Roeper
+- Informationen gesammelt
+- Verpacken und Abgeben des Projektes
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **2h45**\
+Was gemacht:
+- Reviews bearbeitet
+- Doku angepasst
+- Diverse Fixes an Dokumenten
+- Readme überarbeitet
+- Build Artefakte aktualisiert und hochgeladen
+
+---
+
+#### Datum: 11.05.2026
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **2h30**\
+Was gemacht:
+- Tests mit Github Workflows zur automatischen Erstellung von JavaDoc und Test Report und anzeigen auf Pages
+
+---
+
+#### Datum: 12.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **1h15**\
+Was gemacht:
+- Vorbereitung nächster Milestone
+- Erstellung neuer Issues
+
+---
+
+#### Datum: 14.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **3h**\
+Was gemacht:
+- Issues vervollständigt
+- Wirwar um #248 (Revision of the CSS file...) geklärt und alle Verbleibenden Bugs in Issues verteilt
