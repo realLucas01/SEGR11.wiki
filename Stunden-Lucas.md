@@ -412,8 +412,8 @@ Was gemacht:
 Kategorie nach Kalkulation: **Risikomanagement**\
 Gebrauchte Zeit: **2h**\
 Was gemacht:
-- Diskussion mit Müller und Roeper
-- Informationen gesammelt
+- Diskussion mit Betreuern
+- Übersicht über Probleme erstellt
 - Verpacken und Abgeben des Projektes
 
 Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
@@ -449,7 +449,8 @@ Was gemacht:
 #### Datum: 14.05.2026
 
 Kategorie nach Kalkulation: **Risikomanagement**\
-Gebrauchte Zeit: **3h**\
+Gebrauchte Zeit: **3h15**\
 Was gemacht:
 - Issues vervollständigt
 - Wirwar um #248 (Revision of the CSS file...) geklärt und alle Verbleibenden Bugs in Issues verteilt
+- Wiki aktuallisiert
