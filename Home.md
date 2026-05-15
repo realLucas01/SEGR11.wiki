@@ -1,7 +1,7 @@
 Die nun neue Homepage für unser Repository!
 
 > [!CAUTION]
-> - Alles was jetzt noch am Programm(also in java_projekt) **neu hinzugefügt** wird läuft unter der Kategorie: **Stabilisierung & Integration**
+> - Alles was jetzt noch am Programm(also in java_projekt) **für neue Features** geändert wird läuft unter der Kategorie: **Stabilisierung & Integration**
 > - Alles was tweaks am Bot und Tests sind läuft unter der Kategorie: **Testphase & Feinschliff**
 > - Alles was an PF und anderen Dokumenten gemacht wird läuft unter der Kategorie: **Dokumentation & Abnahme**
 
