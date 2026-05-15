@@ -1,7 +1,9 @@
 Die nun neue Homepage für unser Repository!
 
 > [!CAUTION]
-> Alles was jetzt noch am Programm(also in java_projekt) geändert wird läuft unter der Kategorie: **Stabilisierung & Integration**
+> - Alles was jetzt noch am Programm(also in java_projekt) **neu hinzugefügt** wird läuft unter der Kategorie: **Stabilisierung & Integration**
+> - Alles was tweaks am Bot und Tests sind läuft unter der Kategorie: **Testphase & Feinschliff**
+> - Alles was an PF und anderen Dokumenten gemacht wird läuft unter der Kategorie: **Dokumentation & Abnahme**
 
 ## Template und Hinweise für die Stundenerfassung
 
@@ -25,16 +27,3 @@ Was gemacht:
 
 
 \---
-
-## Kategorien nach der Kalkulation
-
-- Konzeption
-- Prototyp & Spielkern
-- Gameplay-Implementierungen
-- Botgegner & Schwierigkeitsstufen
-- UI/UX Nutzerführung
-- Stabilisierung & Integration
-- Testphase & Feinschliff
-- Dokumentation & Abnahme
-
-
