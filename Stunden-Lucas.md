@@ -454,3 +454,25 @@ Was gemacht:
 - Issues vervollständigt
 - Wirwar um #248 (Revision of the CSS file...) geklärt und alle Verbleibenden Bugs in Issues verteilt
 - Wiki aktuallisiert
+
+---
+
+#### Datum: 15.05.2026
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **4h**\
+Was gemacht:
+- Bug gefunden und Issue erstellt(#288)
+- Automatisierung der Build Artefakte JavaDoc und Test-Coverage Report und jeweiliges Deployen auf eine eigene Github Page
+- Automatischer Check auf unseren Code Style per Reviewdog und Checkstyle fertig eingebaut
+
+---
+
+#### Datum: 17.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **1h15**\
+Was gemacht:
+- Orga
+
+---
