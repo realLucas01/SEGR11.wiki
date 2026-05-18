@@ -243,6 +243,38 @@ Gebrauchte Zeit: 2.5 Stunden \
 Was gemacht:
 - Reviews bearbeitet
 
+---
+
+#### Datum: 07.05.2026
+
+Kategorie nach Kalkulation: UI/UX Nutzerführung      \
+Gebrauchte Zeit: 0.5 Stunden \
+Was gemacht:
+- Reviews bearbeitet
+- Fehler behoben
+
+Kategorie nach Kalkulation: Dokumentation/Planung               \
+Gebrauchte Zeit: 1.0 Stunden \
+Was gemacht:
+- Reviews bearbeitet
+- Ablaufdiagramm bearbeitet
+
+Kategorie nach Kalkulation: Risikomanagment     \
+Gebrauchte Zeit: 1.0 Stunden \
+Was gemacht:
+
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 0.5 Stunden \
+Was gemacht:
+- Reviews bearbeitet
+
+---
+#### Datum: 15.05.2026
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 2 Stunden \
+Was gemacht:
+- neue UnitTests für die Bot Strategie
+
 
 
 
