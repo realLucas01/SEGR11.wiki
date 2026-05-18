@@ -476,3 +476,12 @@ Was gemacht:
 - Orga
 
 ---
+
+#### Datum: 18.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **20min**\
+Was gemacht:
+- Orga
+
+---
