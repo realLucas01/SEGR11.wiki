@@ -485,3 +485,12 @@ Was gemacht:
 - Orga
 
 ---
+
+#### Datum: 19.05.2026
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **40min**\
+Was gemacht:
+- Fix im Workflow für das JavaDoc+Test Report
+
+---
