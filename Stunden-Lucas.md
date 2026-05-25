@@ -494,3 +494,28 @@ Was gemacht:
 - Fix im Workflow für das JavaDoc+Test Report
 
 ---
+
+#### Datum: 20.05.2026
+
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Review bearbeitet
+- ReadME text angepasst
+
+---
+
+#### Datum: 21.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Fragen an Müller bezügl. Bewertung und neuer/upgedateter Dokumente
+- Aktueller Stand wegen Teammitglied
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **20min**\
+Was gemacht:
+- Review
+
+---
