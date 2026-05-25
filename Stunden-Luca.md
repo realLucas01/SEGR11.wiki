@@ -275,6 +275,14 @@ Gebrauchte Zeit: 2 Stunden \
 Was gemacht:
 - neue UnitTests für die Bot Strategie
 
+---
+#### Datum: 25.05.2026
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 2 Stunden \
+Was gemacht:
+- fixes für die Code Convention
+
+
 
 
 
