@@ -519,3 +519,12 @@ Was gemacht:
 - Review
 
 ---
+
+#### Datum: 25.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **15min**\
+Was gemacht:
+- Orga
+
+---
