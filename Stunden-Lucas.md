@@ -523,8 +523,18 @@ Was gemacht:
 #### Datum: 25.05.2026
 
 Kategorie nach Kalkulation: **Risikomanagement**\
-Gebrauchte Zeit: **15min**\
+Gebrauchte Zeit: **30min**\
 Was gemacht:
 - Orga
 
 ---
+
+#### Datum: 26.05.2026
+
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- Review bearbeitet
+- Zusatzinfos für Issue hinzugefügt
+
+--
