@@ -537,7 +537,7 @@ Was gemacht:
 - Review bearbeitet
 - Zusatzinfos für Issue hinzugefügt
 
---
+---
 
 #### Datum: 27.05.2026
 
@@ -546,7 +546,7 @@ Gebrauchte Zeit: **30min**\
 Was gemacht:
 - Kommunikation/Orga mit Teammitglied
 
---
+---
 
 #### Datum: 28.05.2026
 
@@ -555,7 +555,7 @@ Gebrauchte Zeit: **45min**\
 Was gemacht:
 - Review bearbeitet
 
---
+---
 
 #### Datum: 29.05.2026
 
@@ -565,4 +565,4 @@ Was gemacht:
 - Reviews bearbeitet
 - Fehler in PR für "Code Convention fix - Code" gesucht und gefixt
 
---
+---
