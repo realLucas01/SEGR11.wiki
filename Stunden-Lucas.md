@@ -560,9 +560,10 @@ Was gemacht:
 #### Datum: 29.05.2026
 
 Kategorie nach Kalkulation: **Stabilisierung & Integration**\
-Gebrauchte Zeit: **3h30**\
+Gebrauchte Zeit: **4h**\
 Was gemacht:
 - Reviews bearbeitet
 - Fehler in PR für "Code Convention fix - Code" gesucht und gefixt
+- Wiki update
 
 ---
