@@ -429,7 +429,7 @@ Was gemacht:
 
 #### Datum: 11.05.2026
 
-Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
 Gebrauchte Zeit: **2h30**\
 Was gemacht:
 - Tests mit Github Workflows zur automatischen Erstellung von JavaDoc und Test Report und anzeigen auf Pages
@@ -459,7 +459,7 @@ Was gemacht:
 
 #### Datum: 15.05.2026
 
-Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
 Gebrauchte Zeit: **4h**\
 Was gemacht:
 - Bug gefunden und Issue erstellt(#288)
@@ -488,7 +488,7 @@ Was gemacht:
 
 #### Datum: 19.05.2026
 
-Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
 Gebrauchte Zeit: **40min**\
 Was gemacht:
 - Fix im Workflow für das JavaDoc+Test Report
@@ -536,5 +536,33 @@ Gebrauchte Zeit: **45min**\
 Was gemacht:
 - Review bearbeitet
 - Zusatzinfos für Issue hinzugefügt
+
+--
+
+#### Datum: 27.05.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Kommunikation/Orga mit Teammitglied
+
+--
+
+#### Datum: 28.05.2026
+
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
+Gebrauchte Zeit: **45min**\
+Was gemacht:
+- Review bearbeitet
+
+--
+
+#### Datum: 29.05.2026
+
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
+Gebrauchte Zeit: **3h30**\
+Was gemacht:
+- Reviews bearbeitet
+- Fehler in PR für "Code Convention fix - Code" gesucht und gefixt
 
 --
