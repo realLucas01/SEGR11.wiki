@@ -191,4 +191,32 @@ Gebrauchte Zeit: **2h**\
 - MainHelpController erstellt für allgemeine Hilfe im Hauptmenü
 - Admindoku aktualisiert mit Build-Script Informationen und final/ Ordner
 
+---
 
+#### Datum: 06.05.2026
+Kategorie nach Kalkulation: **Bugfixing & Implementierung **\
+Gebrauchte Zeit: **2h**\
+- Letzte Reviews und Feinschliff
+
+---
+
+#### Datum: 18.05.2026
+Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
+Gebrauchte Zeit: **1h**\
+- Überblick über die neuen Issues
+- Einschreibung in Issue: Test Coverage erhöhen
+
+---
+
+#### Datum: 30.05.2026
+Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
+Gebrauchte Zeit: **3h**\
+- JaCoCo Konfigurationsfehler analysiert und behoben - Counter von LINE auf INSTRUCTION geändert 
+- beide Plugins auf Version 0.8.12 angeglichen 
+- Minimum von 0.48 auf 0.55 angehoben
+- Neue Tests für BrandingService geschrieben
+- Neuen Test für LocalizationService geschrieben 
+- Infrastructure Coverage von 56% auf 100% erhöht, Gesamtcoverage von 59% auf 63%
+- PR #298 erstellt auf Branch test-coverage
+
+---
