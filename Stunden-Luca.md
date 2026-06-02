@@ -289,6 +289,21 @@ Gebrauchte Zeit: 2 Stunden \
 Was gemacht:
 - Code Convention
 
+---
+
+#### Datum: 29.05.2026
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 0.5 Stunden \
+Was gemacht:
+- Code Convention
+
+---
+#### Datum: 02.06.2026
+Kategorie nach Kalkulation: Testphase & Feinschliff      \
+Gebrauchte Zeit: 4 Stunden \
+Was gemacht:
+- Reviews bearbeitet
+
 
 
 
