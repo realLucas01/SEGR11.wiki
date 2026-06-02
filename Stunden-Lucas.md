@@ -582,3 +582,27 @@ Was gemacht:
 - Review bearbeitet
 
 ---
+
+
+#### Datum: 01.06.2026
+
+Kategorie nach Kalkulation: **Risikomanagement**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Orga
+- Nachricht in Gruppe
+- Überblick behalten
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **30min**\
+Was gemacht:
+- Review bearbeitet
+- Teammitglied Hilfe
+
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
+Gebrauchte Zeit: **1h**\
+Was gemacht:
+- Review bearbeitet
+- Angefangen Merge von #294(Implement winning move feature[...]) zu Bearbeiten
+
+---
