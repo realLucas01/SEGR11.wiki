@@ -587,10 +587,10 @@ Was gemacht:
 #### Datum: 01.06.2026
 
 Kategorie nach Kalkulation: **Risikomanagement**\
-Gebrauchte Zeit: **30min**\
+Gebrauchte Zeit: **45min**\
 Was gemacht:
 - Orga
-- Nachricht in Gruppe
+- Nachrichten in Gruppe/an diverse Teammitglieder
 - Überblick behalten
 
 Kategorie nach Kalkulation: **Testphase & Feinschliff**\
@@ -600,7 +600,7 @@ Was gemacht:
 - Teammitglied Hilfe
 
 Kategorie nach Kalkulation: **Stabilisierung & Integration**\
-Gebrauchte Zeit: **1h**\
+Gebrauchte Zeit: **45min**\
 Was gemacht:
 - Review bearbeitet
 - Angefangen Merge von #294(Implement winning move feature[...]) zu Bearbeiten
