@@ -583,7 +583,6 @@ Was gemacht:
 
 ---
 
-
 #### Datum: 01.06.2026
 
 Kategorie nach Kalkulation: **Risikomanagement**\
@@ -604,5 +603,29 @@ Gebrauchte Zeit: **45min**\
 Was gemacht:
 - Review bearbeitet
 - Angefangen Merge von #294(Implement winning move feature[...]) zu Bearbeiten
+
+---
+
+#### Datum: 02.06.2026
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**\
+Gebrauchte Zeit: **1h30**\
+Was gemacht:
+- Reviews
+- erstes Update des Projektbegleitenden Berichtes
+
+Kategorie nach Kalkulation: **Testphase & Feinschliff**\
+Gebrauchte Zeit: **2h30min**\
+Was gemacht:
+- Reviews
+- Lösen von Merge Konflikt in #298
+- Lösen mehrere Merge Konflikte + Zusammenlegen in/von #299 und #301
+- Teammitglied bei Problemen helfen
+
+Kategorie nach Kalkulation: **Stabilisierung & Integration**\
+Gebrauchte Zeit: **1h30**\
+Was gemacht:
+- Reviews
+- Lösen von Merge Konflikt in #294
 
 ---
