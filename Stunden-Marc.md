@@ -166,3 +166,86 @@ Was gemacht:
 
 ---
 
+#### Datum: 26.05.2026
+
+Kategorie nach Kalkulation: Dokumentation & Abnahme
+Gebrauchte Zeit: 3,0 h
+Was gemacht:
+
+Überarbeitung des Pflichtenhefts für Etappe 1
+Aktualisierung des Screenflows und der UML-Diagramme
+Anpassung des Klassendiagramms an den aktuellen Entwicklungsstand
+Überarbeitung der Beschriftungen und Anwendungsfallbezeichnungen
+Einarbeitung von Review-Anmerkungen und fachlichen Korrekturen
+
+---
+
+#### Datum: 28.05.2026
+
+Kategorie nach Kalkulation: Stabilisierung & Integration
+Gebrauchte Zeit: 3,5 h
+Was gemacht:
+
+Behebung verschiedener UI- und Theme-Probleme
+Fehleranalyse bei Schriftarten und CSS-Einbindung
+Anpassung von Font-Pfaden und Ressourcenreferenzen
+Korrektur von Layout- und Darstellungsfehlern auf mehreren Screens
+Behebung von Problemen nach Merge-Konflikten
+Anpassung von Code-Formatierungen an die Team-Code-Conventions
+
+---
+
+#### Datum: 30.05.2026
+
+Kategorie nach Kalkulation: Stabilisierung & Integration
+Gebrauchte Zeit: 5,0 h
+Was gemacht:
+
+Implementierung der Anzeige von Gewinnkombinationen nach Spielende
+Erweiterung der Spiellogik zur Speicherung der Gewinnpositionen
+Anpassung von FourConnectGame und FourConnectRules
+Integration eines Buttons zur Anzeige der Gewinnkombination im Endscreen
+Umstellung des UI-Designs auf ein dunkles Farbschema
+Einarbeitung und Umsetzung mehrerer Review-Anmerkungen
+
+---
+
+#### Datum: 31.05.2026
+
+Kategorie nach Kalkulation: Testphase & Feinschliff
+Gebrauchte Zeit: 2,5 h
+Was gemacht:
+
+Refactoring der Gewinnpositionslogik zur Reduzierung von Code-Duplikaten
+Umbenennung und Vereinheitlichung von Methodenbezeichnungen
+Durchführung von Funktionstests für Gewinnkombinationen
+Prüfung der UI-Darstellung in verschiedenen Auflösungen
+Behebung kleinerer Fehler im Zusammenhang mit der neuen Funktionalität
+
+---
+
+#### Datum: 02.06.2026
+
+Kategorie nach Kalkulation: Stabilisierung & Integration
+Gebrauchte Zeit: 3,0 h
+Was gemacht:
+
+Auflösung komplexer Merge-Konflikte zwischen Entwicklungszweigen
+Anpassung von Importpfaden nach Paketumstrukturierungen
+Behebung von Fehlern nach Code-Reviews
+Korrektur inkonsistenter Methodenbezeichnungen in Position und zugehörigen Tests
+Abschlussprüfung der Integration vor dem Merge in den Main-Branch
+
+---
+
+#### Datum: 03.06.2026
+
+Kategorie nach Kalkulation: **Dokumentation & Abnahme**
+Gebrauchte Zeit: **2,0 h**
+Was gemacht:
+
+* Aktualisierung der Administrationsdokumentation auf den aktuellen Paket- und Projektnamen
+* Anpassung von JAR-Bezeichnungen, Paketpfaden und Projektstruktur
+* Überarbeitung der Entwicklerdokumentation
+* Aktualisierung des Pflichtenhefts anhand des finalen Projektstands
+* Abgleich der Dokumentation mit dem aktuellen Quellcode und den UML-Diagrammen
