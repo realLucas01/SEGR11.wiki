@@ -220,3 +220,35 @@ Gebrauchte Zeit: **3h**\
 - PR #298 erstellt auf Branch test-coverage
 
 ---
+
+#### Datum: 01.01.2026
+Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
+Gebrauchte Zeit: **0.5h**\
+- Reviews
+
+---
+
+#### Datum: 02.01.2026
+Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
+Gebrauchte Zeit: **0.5h**\
+- Reviews & Approves
+
+---
+
+#### Datum: 02.01.2026
+Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
+Gebrauchte Zeit: **0.5h**\
+- Reviews & Approves
+
+
+
+#### Datum: 03.05.2026
+Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
+Gebrauchte Zeit: **4h**\
+- BrandingService und LocalizationService Tests aktualisiert
+--FourConnectRulesTest erweitert: 5 neue Tests für getLastWinningPositions()
+- FourConnectGameTest erweitert: Tests für getCurrentPlayerIndex(), dropDisc() mit Sieg, getWinningPositions()
+- Gesamtcoverage von 59% auf 61% erhöht, FourConnect von 79% auf 82%, Infrastructure auf 100%
+- PR test-coverage reopened und gepusht
+- Reviewdog Warnungen gefixt
+- Anwenderschulung und Projektbericht reviewed
