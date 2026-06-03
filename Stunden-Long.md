@@ -240,7 +240,7 @@ Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
 Gebrauchte Zeit: **0.5h**\
 - Reviews & Approves
 
-
+---
 
 #### Datum: 03.05.2026
 Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
@@ -252,3 +252,5 @@ Gebrauchte Zeit: **4h**\
 - PR test-coverage reopened und gepusht
 - Reviewdog Warnungen gefixt
 - Anwenderschulung und Projektbericht reviewed
+
+---
