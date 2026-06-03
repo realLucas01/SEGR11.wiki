@@ -221,28 +221,21 @@ Gebrauchte Zeit: **3h**\
 
 ---
 
-#### Datum: 01.01.2026
+#### Datum: 01.06.2026
 Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
 Gebrauchte Zeit: **0.5h**\
 - Reviews
 
 ---
 
-#### Datum: 02.01.2026
+#### Datum: 02.06.2026
 Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
 Gebrauchte Zeit: **0.5h**\
 - Reviews & Approves
 
 ---
 
-#### Datum: 02.01.2026
-Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
-Gebrauchte Zeit: **0.5h**\
-- Reviews & Approves
-
----
-
-#### Datum: 03.05.2026
+#### Datum: 03.06.2026
 Kategorie nach Kalkulation: ** Testphase & Feinschliff**\
 Gebrauchte Zeit: **4h**\
 - BrandingService und LocalizationService Tests aktualisiert
