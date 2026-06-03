@@ -250,7 +250,7 @@ Was gemacht:
 #### Datum: 02.06.2026
 
 Kategorie nach Kalkulation: **Feinschliff**\
-Gebrauchte Zeit: **2**\
+Gebrauchte Zeit: **4**\
 Was gemacht:
 - Code Convention
 - Feedback Reviews
@@ -260,7 +260,7 @@ Was gemacht:
 #### Datum: 03.06.2026
 
 Kategorie nach Kalkulation: **Dokumentation&Abnahme**\
-Gebrauchte Zeit: **2**\
+Gebrauchte Zeit: **4**\
 Was gemacht:
 - Schreiben der Anwenderschulung
 
